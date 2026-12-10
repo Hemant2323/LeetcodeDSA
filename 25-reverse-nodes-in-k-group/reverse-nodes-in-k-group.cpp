@@ -21,10 +21,11 @@ public:
         for (int i = 0; i < arr.size(); i += k) {
             int left=arr.size()-i;
             if(left>=k){
-                reverse(arr.begin() + i, arr.begin() + min(i + k, (int)arr.size()));
+                reverse(arr.begin() + i, arr.begin() +i+k);
             }
             
         }
+        // min(i + k, (int)arr.size())
 
         ListNode* neww = new ListNode();
         ListNode* temp1 = neww;
